@@ -18,7 +18,7 @@ function login() {
     let inputPass = prompt("Enter password:");
 
     // LOGICAL ERROR (IMPORTANT)
-    if (inputUser == username || inputPass == password) {
+    if (inputUser == username && inputPass == password) {
         alert("Login Successful");
     } else {
         alert("Invalid Credentials");
