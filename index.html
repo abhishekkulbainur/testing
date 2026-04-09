@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Demo</title>
+</head>
+<body>
+
+<h2>Login System</h2>
+
+<button onclick="login()">Login</button>
+
+<script>
+function login() {
+    let username = "admin";
+    let password = "1234";
+
+    let inputUser = prompt("Enter username:");
+    let inputPass = prompt("Enter password:");
+
+    // LOGICAL ERROR (IMPORTANT)
+    if (inputUser == username || inputPass == password) {
+        alert("Login Successful");
+    } else {
+        alert("Invalid Credentials");
+    }
+}
+</script>
+
+</body>
+</html>
